@@ -1,18 +1,18 @@
-# 8bits - COMPUTERS
+## 8bits - COMPUTERS
 * Amstrad CPC
 * C64
 * MSX
 * ZX
 
-# 8 bits - CONSOLE
+## 8 bits - CONSOLE
 * NES
 * SMS
 
-# 16 bits - COMPUTERS
+## 16 bits - COMPUTERS
 * AMIGA 500
 * i286 (EGA)
 * ATARI ST
 
-# 16 bits - CONSOLE
+## 16 bits - CONSOLE
 * GENESIS / MEGADRIVE
 * SUPER NES
